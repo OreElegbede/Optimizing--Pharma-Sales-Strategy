@@ -27,7 +27,7 @@ NovaMed faced challenges in optimizing its sales performance, managing inventory
 ### **AIM OF THE PROJECT**
 As part of our efforts to enhance sales monitoring and customer insights, we developed an interactive POWER BI dashboard focusing on two key areas:
 
-- Top/Bottom Analysis- This tracked overall sales metrics, including revenue, profit, and cost of goods sold, with month over month comparisons. It wil also highlught the top performing and underperforming drugs and customers based on dynamic measures.
+- Top/Bottom Analysis- This tracked overall sales metrics, including revenue, profit, and cost of goods sold, with month over month comparisons. It also highlighted the top performing and underperforming drugs and customers based on dynamic measures.
 
 <img width="1116" height="743" alt="image" src="https://github.com/user-attachments/assets/f4b96b56-1561-47d7-ba2c-78ee5386fc95" />
   
